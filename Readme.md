@@ -6,3 +6,8 @@
 - Understanding Seaborn Datasets
 - Built-in Datasets in Seaborn
 - Loading and Exploring Datasets
+
+### Module 2: Plotting
+- Basic Seaborn Plotting
+- Scatter Plot
+- Line Plot
