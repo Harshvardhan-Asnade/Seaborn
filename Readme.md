@@ -11,3 +11,4 @@
 - Basic Seaborn Plotting
 - Scatter Plot
 - Line Plot
+- Bar Plot
