@@ -12,3 +12,4 @@
 - Scatter Plot
 - Line Plot
 - Bar Plot
+- Count Plot
