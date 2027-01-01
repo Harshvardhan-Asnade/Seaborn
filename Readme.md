@@ -14,3 +14,4 @@
 - Hist Plot
 - KDE Plot
 - ECDF Plot
+- Rug Plot
