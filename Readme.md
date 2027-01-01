@@ -14,3 +14,4 @@
 - Bar Plot
 - Count Plot
 - Hist Plot
+- KDE Plot
