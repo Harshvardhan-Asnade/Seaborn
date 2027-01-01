@@ -13,3 +13,4 @@
 - Line Plot
 - Bar Plot
 - Count Plot
+- Hist Plot
